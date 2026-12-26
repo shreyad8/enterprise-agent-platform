@@ -1,0 +1,13 @@
+Employee Expense Reimbursement Policy
+
+Employees may request reimbursement for approved business
+travel, office supplies, and professional development.
+
+All reimbursement requests must be submitted within 30 days
+of the expense date.
+
+Expenses exceeding $100 require an itemized receipt.
+
+Expenses exceeding $500 require manager approval.
+
+Reimbursement requests are processed within 10 business days.

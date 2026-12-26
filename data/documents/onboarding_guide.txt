@@ -1,0 +1,11 @@
+Employee Onboarding Guide
+
+New employees must complete security awareness training
+within their first week.
+
+Employees should activate their company email account,
+enable multi-factor authentication, and configure access
+to approved internal applications.
+
+Managers are responsible for scheduling introductory
+meetings with relevant team members.
